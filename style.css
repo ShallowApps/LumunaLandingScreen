@@ -62,7 +62,8 @@ select { font-size: 12px; border: 0; background: var(--bg); color: var(--body); 
 .eyebrow { font-size: 10px; letter-spacing: .17em; font-weight: 600; color: var(--accent); text-transform: uppercase; margin-bottom: 18px; }
 .hero-intro { color: var(--ink); font-size: 19px; margin-top: 24px; }
 .hero-body { max-width: 570px; margin: 16px auto 28px; font-size: 17px; }
-.coming-soon { display: inline-block; padding: 12px 24px; border: 1px solid var(--accent); border-radius: 8px; color: var(--ink); background: var(--surface); font-size: 13px; font-weight: 500; }
+.app-store-link { display: inline-block; }
+.app-store-link img { display: block; height: 48px; width: auto; }
 .fine-print { color: var(--muted); font-size: 12px; max-width: 450px; margin: 18px auto; }
 .explore-link { display: inline-flex; gap: 20px; align-items: center; font-size: 12px; margin-top: 12px; }
 .product-story { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; gap: 55px; border-block: 1px solid var(--line); padding-block: 70px; }
@@ -78,7 +79,7 @@ select { font-size: 12px; border: 0; background: var(--bg); color: var(--body); 
 .closing { text-align: center; padding: 55px 0 65px; border-top: 1px solid var(--line); }
 .closing>img { border-radius: 15px; margin: 0 auto 22px; }
 .closing h2 { font-size: clamp(30px, 3.5vw, 42px); }
-.closing .coming-soon { margin-top: 26px; }
+.closing .app-store-link { margin-top: 26px; }
 .closing-help { font-size: 13px; margin-top: 25px; }
 .preview-note { font-size: 11px; color: var(--muted); margin-top: 32px; }
 footer { padding-block: 30px; border-top: 1px solid var(--line); }

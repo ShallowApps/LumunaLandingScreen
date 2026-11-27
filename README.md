@@ -22,7 +22,7 @@ System appearance is the default. Light and Dark overrides are stored in `lumuna
 
 `images/` contains WebP copies of the four user-supplied App Store preview images. Originals remain in `AppStore/screenshots-lumuna-duo/cutouts/` and `AppStore/screenshots-lumuna/iPhone-medium-1206x2622/`. These include illustrative device mockups; the page labels them as previews. Regenerate using `cwebp -q 86 input.png -o output.webp`.
 
-Launch messaging displays “Coming soon on the App Store” without pricing. The launch badges are intentionally non-interactive; add the verified listing link when the app is available.
+The hero, closing section, and support FAQ link directly to Lumuna’s App Store listing.
 
 Contact: contact@shallowapps.com
 
@@ -55,4 +55,4 @@ The site has no forms, account system, external scripts, remote fonts, analytics
 
 GitHub Pages controls response headers. Meta CSP cannot enforce frame-ancestors or headers such as HSTS and X-Content-Type-Options; these require a hosting/CDN configuration if needed. No unused _headers file is included because GitHub Pages would not apply it. Domain/DNS/HTTPS settings must be verified after deployment; local review cannot certify them.
 
-SEO includes a descriptive title, description, canonical HTTPS URL, Open Graph/Twitter metadata, image descriptions and dimensions, WebSite structured data, robots.txt and a one-URL sitemap. The coming-soon app is not given fabricated prices, ratings, or download availability in structured data. The 404 page is noindex and retains GitHub Pages' 404 status instead of redirecting every missing address to the homepage. Indexing and ranking are determined by search engines.
+SEO includes a descriptive title, description, canonical HTTPS URL, Open Graph/Twitter metadata, image descriptions and dimensions, WebSite structured data, robots.txt and a one-URL sitemap. The 404 page is noindex and retains GitHub Pages' 404 status instead of redirecting every missing address to the homepage. Indexing and ranking are determined by search engines.
