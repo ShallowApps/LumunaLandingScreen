@@ -9,11 +9,12 @@ appearance.addEventListener('change', () => {
     else localStorage.setItem('lumuna-theme', theme);
   } catch { /* The selected theme still works when browser storage is disabled. */ }
 });
+const homeTitle = document.title;
 const titles = { support: 'Help & Support', privacy: 'Privacy Policy', terms: 'Terms of Use' };
 function showPage({ focus = false } = {}) {
   const id = location.hash.slice(1);
   const page = Object.hasOwn(titles, id) ? id : '';
-  document.title = page ? `${titles[page]} – Lumuna` : "Lumuna \u2014 Virtual Makeup Mirror for iPhone";
+  document.title = page ? `${titles[page]} – Lumuna` : homeTitle;
   document.querySelectorAll('header nav a').forEach(a => {
     if (a.hash === `#${id}`) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
