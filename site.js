@@ -21,7 +21,7 @@ function showPage({ focus = false } = {}) {
   });
   if (page || !id || id === 'home') window.scrollTo({ top: 0, behavior: 'instant' });
   if (focus && (page || id === 'home' || id === 'explore')) {
-    const target = document.querySelector(page ? `#${page} h1` : id === 'explore' ? '#explore-title' : '#hero-title');
+    const target = document.querySelector(page ? `#${page} h2` : id === 'explore' ? '#explore-title' : '#hero-title');
     target.setAttribute('tabindex', '-1');
     target.focus({ preventScroll: true });
     if (id === 'explore') document.getElementById('explore').scrollIntoView({ behavior: 'instant', block: 'start' });
