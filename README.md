@@ -1,6 +1,6 @@
 # Lumuna landing page
 
-Static site for https://lumuna.app. No build step, dependencies, external fonts, or analytics.
+Static site for https://lumuna.app. The site has no build step. Google Analytics runs on the production domain.
 
 ## Preview
 
@@ -51,7 +51,7 @@ Official guidance:
 
 ## Static security and SEO
 
-The site has no forms, account system, external scripts, remote fonts, analytics, or API calls. A meta Content Security Policy allows only local scripts, styles, and images; blocks network requests by scripts, embedded content, plugins, and form submissions; and permits only the exact hashed inline structured-data block. If that JSON is edited, update its CSP SHA-256 hash too. The appearance bootstrap lives in theme.js to avoid executable inline JavaScript. A no-referrer policy limits outgoing referrer information. Descriptive PNG metadata has been removed.
+The content security policy permits the Google Analytics tag and its collection endpoints, the Product Hunt badge image, local assets, and the exact hashed inline structured-data block. If that JSON is edited, update its CSP SHA-256 hash too. The appearance bootstrap lives in theme.js to avoid executable inline JavaScript. A no-referrer policy limits outgoing referrer information. Descriptive PNG metadata has been removed.
 
 GitHub Pages controls response headers. Meta CSP cannot enforce frame-ancestors or headers such as HSTS and X-Content-Type-Options; these require a hosting/CDN configuration if needed. No unused _headers file is included because GitHub Pages would not apply it. Domain/DNS/HTTPS settings must be verified after deployment; local review cannot certify them.
 

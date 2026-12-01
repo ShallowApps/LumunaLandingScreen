@@ -62,6 +62,13 @@ select { font-size: 12px; border: 0; background: var(--bg); color: var(--body); 
 .eyebrow { font-size: 10px; letter-spacing: .17em; font-weight: 600; color: var(--accent); text-transform: uppercase; margin-bottom: 18px; }
 .hero-intro { color: var(--ink); font-size: 19px; margin-top: 24px; }
 .hero-body { max-width: 570px; margin: 16px auto 28px; font-size: 17px; }
+.hero-badges { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; }
+.badge-dark, :root[data-theme="dark"] .badge-light { display: none; }
+:root[data-theme="dark"] .badge-dark { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .badge-light { display: none; }
+  :root:not([data-theme]) .badge-dark { display: block; }
+}
 .app-store-link { display: inline-block; }
 .app-store-link img { display: block; height: 48px; width: auto; }
 .fine-print { color: var(--muted); font-size: 12px; max-width: 450px; margin: 18px auto; }
